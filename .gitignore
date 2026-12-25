@@ -1,0 +1,25 @@
+# Virtual Environment
+venv/
+.venv/
+env
+
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# VS Code / IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Data files
+# *.csv
+# data/*.csv
+
+# Environment variables
+.env
+.env.local
